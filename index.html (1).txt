@@ -1,0 +1,331 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steven Pierre | Senior Account Executive & Sales Leader</title>
+    <style>
+        :root {
+            --primary: #1e3a8a; /* Deep Trust Blue */
+            --secondary: #0d9488; /* Teal Accent */
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #3b82f6);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+
+        .header-container h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -1px;
+        }
+
+
+        .header-container h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+
+
+        .contact-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            padding: 5px 10px;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 4px;
+            background: rgba(255,255,255,0.1);
+            transition: all 0.3s;
+        }
+
+
+        .contact-links a:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+
+        h3.section-title {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+
+        .metric-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            text-align: center;
+            border-top: 4px solid var(--secondary);
+        }
+
+
+        .metric-card h4 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+
+        .tag {
+            background: #e2e8f0;
+            color: var(--dark);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+
+        .job {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            margin-bottom: 1.5rem;
+        }
+
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+
+        .job-title h4 {
+            font-size: 1.3rem;
+            color: var(--dark);
+        }
+
+
+        .job-title span {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+
+        .job-date {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+
+        .job-details {
+            padding-left: 1.2rem;
+        }
+
+
+        .job-details li {
+            margin-bottom: 0.5rem;
+            color: #334155;
+        }
+
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+
+        @media (max-width: 768px) {
+            .job-header {
+                flex-direction: column;
+            }
+            .job-date {
+                margin-top: 0.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <div class="header-container">
+            <h1>Steven Pierre</h1>
+            <h2>Senior Account Executive | Account Management | Business Development</h2>
+            <div class="contact-links">
+                <a href="mailto:steven.pierre@icloud.com">📧 Email Me</a>
+                <a href="tel:9174995050">📞 (917) 499-5050</a>
+                <a href="https://www.linkedin.com/in/steve-pierre-581a36234/" target="_blank">🔗 LinkedIn</a>
+                <span style="display:inline-block; margin-left:10px; color:rgba(255,255,255,0.8);">📍 Tampa, FL</span>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="container">
+        
+        <!-- HIGH-IMPACT METRICS SECTION -->
+        <section>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <h4>130%</h4>
+                    <p>Top Quota Attainment achieved consistently in high-performance SaaS environments.</p>
+                </div>
+                <div class="metric-card">
+                    <h4>$2.5M+</h4>
+                    <p>Total individual contract revenue generated and expanded across SMB & Mid-Market.</p>
+                </div>
+                <div class="metric-card">
+                    <h4>10+ Yrs</h4>
+                    <p>Of hands-on experience across the full sales cycle, account retention, and relationship management.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CORE COMPETENCIES -->
+        <section>
+            <h3 class="section-title">Core Competencies</h3>
+            <div class="skills-tags">
+                <div class="tag">Full Sales Cycle Management</div>
+                <div class="tag">SaaS & Consultative Selling</div>
+                <div class="tag">Account Retention & Expansion</div>
+                <div class="tag">SMB & Mid-Market Sales</div>
+                <div class="tag">Pipeline Management & Forecasting</div>
+                <div class="tag">CRM Platforms (Salesforce, HubSpot)</div>
+                <div class="tag">Cold Outreach & Prospecting</div>
+                <div class="tag">Client Relationship Management</div>
+                <div class="tag">Revenue Growth Strategies</div>
+                <div class="tag">Product Demonstrations</div>
+                <div class="tag">Negotiation & Closing</div>
+            </div>
+        </section>
+
+
+        <!-- EXPERIENCE -->
+        <section>
+            <h3 class="section-title">Professional Experience</h3>
+
+
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">
+                        <h4>Senior Account Executive — <span>Finally</span></h4>
+                    </div>
+                    <div class="job-date">Oct 2021 - Present | Boca Raton, FL (Remote/Hybrid)</div>
+                </div>
+                <ul class="job-details">
+                    <li>Manage a portfolio of 40+ SMB accounts, overseeing the full customer lifecycle from acquisition through renewal, retention, and expansion.</li>
+                    <li>Consistently exceed quarterly sales quotas, achieving 110%-130% of target in a high-performance sales environment.</li>
+                    <li>Drive revenue growth by identifying upsell and cross-sell opportunities aligned with client business goals and operational needs.</li>
+                    <li>Partner closely with product and operations teams to improve customer adoption, resolve issues, and enhance client experience.</li>
+                </ul>
+            </div>
+
+
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">
+                        <h4>Senior Account Manager — <span>Rectangle Health</span></h4>
+                    </div>
+                    <div class="job-date">2016 - 2021 | Valhalla, NY</div>
+                </div>
+                <ul class="job-details">
+                    <li>Managed SMB and mid-market healthcare accounts with a focus on retention, customer satisfaction, and revenue expansion.</li>
+                    <li>Generated more than $2M in new and expanded business through consultative sales strategies and relationship management.</li>
+                    <li>Conducted needs analysis and workflow evaluations to identify opportunities for product adoption and account growth.</li>
+                </ul>
+            </div>
+
+
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">
+                        <h4>Business Development Manager — <span>Premium Productions Inc.</span></h4>
+                    </div>
+                    <div class="job-date">2012 - 2016 | Mt. Kisco, NY</div>
+                </div>
+                <ul class="job-details">
+                    <li>Led new business development initiatives targeting SMB and mid-market clients through outbound prospecting, networking, and referrals.</li>
+                    <li>Generated more than $500K annually in revenue through disciplined pipeline management and consistent deal execution.</li>
+                    <li>Mentored junior sales representatives on prospecting, objection handling, and closing techniques.</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section>
+            <h3 class="section-title">Education</h3>
+            <div class="job" style="padding: 1.5rem;">
+                <strong>St. John's University</strong><br>
+                Bachelor of Science in Business
+            </div>
+        </section>
+
+
+    </div>
+
+
+    <footer>
+        <p>&copy; 2026 Steven Pierre. Built for Performance & Growth.</p>
+    </footer>
+
+
+</body>
+</html>
